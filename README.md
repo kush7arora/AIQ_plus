@@ -44,7 +44,7 @@ To handle missing values in datasets using **graph-based similarity** instead of
 
 ---
 
-## 📊 Results (Add Images Here)
+## 📊 Results 
 
 ### 🔸 Comparison Metrics
 
@@ -53,13 +53,13 @@ To handle missing values in datasets using **graph-based similarity** instead of
 * Graph-Based Imputation
 
 
-
-```
 <img width="562" height="435" alt="image" src="https://github.com/user-attachments/assets/22844684-5c66-4cd5-bb45-ea42f352d978" />
-
 <img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/d2992220-5d27-4ff3-92c6-ce2ce227a902" />
 
-```
+
+
+
+
 
 ---
 
@@ -131,12 +131,12 @@ Image → Block Division → Feature Extraction
 
 ## 🔸 Visual Comparison
 
-📷 Insert:
 
-```
+
+
 <img width="950" height="196" alt="image" src="https://github.com/user-attachments/assets/d4924db3-bb40-4389-a557-18a2b68481b0" />
 
-```
+
 
 * Original Image
 * Static Compression
@@ -146,13 +146,13 @@ Image → Block Division → Feature Extraction
 
 ## 🔸 Decision Map (Core Contribution)
 
-📷 Insert:
 
-```
+
+
 <img width="520" height="403" alt="image" src="https://github.com/user-attachments/assets/b2b9e647-3195-436b-8b28-765ad00ec61d" />
 <img width="484" height="303" alt="image" src="https://github.com/user-attachments/assets/3625a071-26c7-4743-9124-8c6247f9bcab" />
 
-```
+
 
 Shows how the model assigns compression spatially.
 
@@ -160,12 +160,12 @@ Shows how the model assigns compression spatially.
 
 ## 🔸 Heatmap of Errors
 
-📷 Insert:
 
-```
+
+
 <img width="941" height="413" alt="image" src="https://github.com/user-attachments/assets/b7577092-1258-4f2f-a625-3b466a755cc3" />
 
-```
+
 
 * Adaptive → localized errors
 * Static → widespread errors
@@ -188,12 +188,12 @@ Shows how the model assigns compression spatially.
 * Laplacian → moderate
 * Entropy → minor
 
-📷 Insert:
 
-```
+
+
 <img width="543" height="435" alt="image" src="https://github.com/user-attachments/assets/cba10789-ea12-4220-80dc-43652ba21e7f" />
 
-```
+
 
 ---
 
